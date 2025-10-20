@@ -1,0 +1,118 @@
+/* ===== Estilos generales ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FFF8F0; /* Fondo crema suave */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: #ffffff; /* Contenedor blanco */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1); /* sombra suave */
+  width: 350px;
+  text-align: center;
+}
+
+/* ===== Input ===== */
+#todo-input {
+  width: 70%;
+  padding: 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  border: 1px solid #6CA0DC; /* borde azul suave */
+}
+
+/* ===== Botón Agregar ===== */
+#add-btn {
+  background-color: #6CA0DC; /* azul suave */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+#add-btn:hover {
+  background-color: #5680C1; /* azul intenso */
+}
+
+/* ===== Lista de tareas ===== */
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#todo-list li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Tareas completadas */
+#todo-list li.completed {
+  text-decoration: line-through;
+  color: #b0b0b0; /* gris suave */
+  opacity: 0.7;
+}
+
+/* Botones dentro de cada tarea */
+#todo-list li button {
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Botón Completar / Desmarcar */
+#todo-list li button.complete-btn {
+  background-color: #6CCBAA; /* verde suave */
+}
+#todo-list li button.complete-btn:hover {
+  background-color: #57A68D; /* verde más intenso */
+}
+
+/* Botón Eliminar */
+#todo-list li button.delete-btn {
+  background-color: #FF6B6B; /* rojo suave */
+}
+#todo-list li button.delete-btn:hover {
+  background-color: #e55050; /* rojo oscuro */
+}
+
+/* ===== Filtros ===== */
+.filters {
+  margin: 15px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.filter-btn {
+  flex: 1;
+  margin: 0 3px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Colores de cada filtro */
+#filter-all { background-color: #FFA07A; }       /* naranja suave */
+#filter-completed { background-color: #FFB347; } /* amarillo suave */
+#filter-pending { background-color: #FFCC70; }   /* mostaza suave */
+
+#filter-all:hover { background-color: #FF7F50; }
+#filter-completed:hover { background-color: #FFA500; }
+#filter-pending:hover { background-color: #FFB84D; }
+
+.filter-btn.active {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
